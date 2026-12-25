@@ -1,0 +1,9 @@
+.cover__title {
+  margin-top: 30px;
+}
+
+@media screen and (max-width: 767px) {
+  .cover__title {
+    margin-top: 16px;
+  }
+}
