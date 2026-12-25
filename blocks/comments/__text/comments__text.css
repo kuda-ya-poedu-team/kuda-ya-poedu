@@ -1,0 +1,17 @@
+.comments__text {
+  max-width: 262px;
+  margin: 26px 0 0;
+}
+
+@media screen and (max-width: 1024px) {
+  .comments__text {
+    max-width: 400px;
+    margin-top: 12px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .comments__text {
+    max-width: 600px;
+  }
+}
