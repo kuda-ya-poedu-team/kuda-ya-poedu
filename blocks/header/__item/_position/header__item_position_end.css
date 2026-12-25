@@ -1,0 +1,9 @@
+.header__item_position_end {
+  margin-left: auto;
+}
+
+@media screen and (max-width: 480px) {
+  .header__item_position_end {
+    margin-left: 0;
+  }
+}

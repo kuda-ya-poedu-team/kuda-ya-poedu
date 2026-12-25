@@ -1,0 +1,16 @@
+.header {
+  padding: 47px max(77px, 50% - 643px) 0;
+  background-color: #fff;
+}
+
+@media screen and (max-width: 1024px) {
+  .header {
+    padding: 34px 40px 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .header {
+    padding: 18px 20px 0;
+  }
+}
