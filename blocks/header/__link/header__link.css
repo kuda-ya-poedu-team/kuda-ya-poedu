@@ -1,0 +1,12 @@
+.header__link {
+  display: block;
+  padding: 6px 0;
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.header__link:hover {
+  opacity: 0.6;
+}
