@@ -26,3 +26,4 @@
 @import url('./blocks/place/__paragraph/place__paragraph.css');
 @import url('./blocks/place/__image/_side/place__image_side_right.css');
 @import url('./blocks/place/__content/_side/place__content_side_left.css');
+@import url('./blocks/place/__description/_offset/place__description_offset_small.css');
