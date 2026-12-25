@@ -1,0 +1,29 @@
+.title {
+  margin: 0;
+  font-size: 37px;
+  font-weight: 600;
+  line-height: 48px;
+  letter-spacing: normal;
+  overflow-wrap: break-word;
+}
+
+@media screen and (max-width: 1024px) {
+  .title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
