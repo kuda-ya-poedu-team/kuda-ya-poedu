@@ -1,0 +1,9 @@
+.place__image_side_right {
+  grid-column: 2;
+}
+
+@media screen and (max-width: 767px) {
+  .place__image_side_right {
+    grid-column: 1;
+  }
+}
