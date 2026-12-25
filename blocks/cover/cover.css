@@ -1,0 +1,21 @@
+.cover {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 87px max(77px, 50% - 643px) 148px max(80px, 50% - 640px);
+  background-color: #fff;
+}
+
+@media screen and (max-width: 1024px) {
+  .cover {
+    padding: 58px 40px 80px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .cover {
+    display: block;
+    padding: 42px 20px 48px;
+  }
+}

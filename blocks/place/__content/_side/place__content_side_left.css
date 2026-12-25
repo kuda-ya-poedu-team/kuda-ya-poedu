@@ -1,0 +1,20 @@
+.place__content_side_left {
+  grid-column: 1;
+  grid-row: 1;
+  padding-right: 40px;
+  padding-left: max(80px, 100% - 640px);
+}
+
+@media screen and (max-width: 1024px) {
+  .place__content_side_left {
+    padding-left: 40px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .place__content_side_left {
+    grid-row: 2;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}

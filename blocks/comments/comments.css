@@ -1,0 +1,16 @@
+.comments {
+  padding: 149px max(77px, 50% - 643px) 140px;
+  background-color: #fff;
+}
+
+@media screen and (max-width: 1024px) {
+  .comments {
+    padding: 80px 40px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .comments {
+    padding: 48px 20px;
+  }
+}

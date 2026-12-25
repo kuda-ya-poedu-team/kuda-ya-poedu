@@ -1,0 +1,36 @@
+.cover__image {
+  flex-shrink: 0;
+  width: 400px;
+  height: auto;
+  aspect-ratio: 1;
+  margin-right: clamp(0px, 55.5556vw - 700px, 100px);
+  object-fit: cover;
+  object-position: 50% 54%;
+  transition: filter 0.3s ease;
+}
+
+.cover:hover .cover__image {
+  filter: brightness(0.7);
+}
+
+@media screen and (max-width: 1024px) {
+  .cover__image {
+    width: 40%;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .cover__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    margin-top: 32px;
+    margin-right: 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .cover__image {
+    aspect-ratio: 1;
+  }
+}
