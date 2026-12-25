@@ -1,0 +1,16 @@
+.place__description_offset_large {
+  max-width: 420px;
+  margin-bottom: 23px;
+}
+
+@media screen and (max-width: 1024px) {
+  .place__description_offset_large {
+    margin-bottom: 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .place__description_offset_large {
+    max-width: 600px;
+  }
+}
